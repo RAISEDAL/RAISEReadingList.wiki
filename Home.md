@@ -110,6 +110,11 @@ Pay special attention to the comments starting with `#SBATCH`. `sbatch` parse th
 
 If you are an attentive reader, you are already familiar with the three lines starting with `source`. The following lines are mostly specific to my use case except for the last line. In the last line, I used an environment variable name `$SLURM_JOB_NAME` which is set automatically based on the job name. To see other available variables, visit [here](https://slurm.schedmd.com/sbatch.html#SECTION_OUTPUT-ENVIRONMENT-VARIABLES).
 
+> Your script must have executable permission before using with `sbatch` or `salloc`. To make a script executable, run
+```sh
+chmod +x <script-name.sh>
+```
+
 Your submitted job will wait for execution based on your hardware requirements and loads on the particular cluster. For instance, for the configuration mentioned above, I got to wait 2-12 hours. Therefore, you DO NOT want your code to fail. The error could come from two sources — an error in your code or your code is not SLURM compatible. To test the first case, run your code from A to Z on your local machine. To test the latter case, use `salloc`. For instance `salloc westgrid.sh`. This will start executing your code immediately in the terminal so that you can see the errors instantly. However, this will contain limited resources available (in terms of memory or clock speed). When you are confident enough that your code is alright, only then submit the job using `sbatch`. And you will likely face some more errors there 😜.
 
 > I have absolutely no doubt that I have missed a couple of things above and you will likely face some more errors. Therefore, face those errors, solve them, and update this doc.
