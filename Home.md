@@ -68,7 +68,7 @@ The packages with no custom build, use the regular `pip install`.
 
 Before, jumping into execution, I will highly recommend looking at all the modules you need to run your code and whether they have a custom build or not. If they do, check the version number(s). Then, run your code on your own machine and make sure your code works fine with that particular version(s). For instance, say you are currently working with pandas 1.4.2 on Python 3.9 but Compute Canada provides a custom build for 1.4.1. Then first locally run your code with pandas 1.4.1 and make sure it runs okay. I will also recommend creating a [requirements.txt](https://pip.pypa.io/en/stable/user_guide/#requirements-files).
 
-## Running A Job
+### Running A Job
 
 Running a job could be so diverse that it is hard to summarize. Therefore, I would HIGHLY recommend having a look at the actual documentation [here](https://docs.alliancecan.ca/wiki/Running_jobs). Nonetheless, I will surmise the basic concepts and provide the script I am using. 
 
