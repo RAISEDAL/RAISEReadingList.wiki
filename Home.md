@@ -20,7 +20,7 @@ The storage facility for Graham is essentially 50 GB of home space, 20 TB tempor
 
 > I am not sure if the quota is user-specific or sponsor-specific (i.e. whether I won 64TB of home space or we all own that together). If someone finds the answer, it would be helpful.
 
-> I GUESS, each cluster holds a separate quota for each user, which means we have 50 GB of home storage in Cedar, Graham, Béluga and Narval (200 GB total). Therefore, I would recommend my colleagues to use anything but Graham (as I am using it).
+> I GUESS, each cluster holds a separate quota for each user, which means we have 50 GB of home storage in Cedar, Graham, Béluga and Narval (200 GB total). Therefore, I would recommend my colleagues to use anything but Narval (as I am using it).
 
 Note that, none of these storages is suitable for repeated I/O operation. If your code contains a large number of file reads, it is recommended to update the code to reduce I/O. For instance, if your dataset consists of thousands of files, they better be merged into the order of tens. However, in case, frequent I/O is mandatory in your work, use node-local storage during computation as described [here](https://docs.alliancecan.ca/wiki/Using_node-local_storage) (not now; first read about SLURM below).
 
